@@ -1,0 +1,19 @@
+# 1. Ignore everything by default
+*
+
+# 2. Allow all directories so Git can search inside them
+!*/
+
+# 3. Allow files that contain a dot (files with extensions)
+!*.*
+
+# 4. Explicitly allow your source code files if they have no extensions (e.g., Makefiles)
+!Makefile
+
+*.zip
+*.txt
+*.xlsx
+*.dSYM
+/OpenXLSX
+*.vscode
+.DS_Store
